@@ -1,0 +1,44 @@
+References,Qty,Value,Footprint,Manufacturer,Part or family,Sheet and row / source,Stocked in list,Mating housing,Notes
+C1 C9 C10 C11 C12 C13 C14 C15 C16 C17 C22 C23 C24 C25 C26 C27 C28 C29 C30 C31 C32 C33 C34 C35 C36 C37 C38,27,100n,Capacitor_SMD:C_0603_1608Metric,Würth Elektronik,885012206095,Capacitors 2,TRUE,,50 V X7R
+C18,1,10n,Capacitor_SMD:C_0603_1608Metric,Würth Elektronik,885012206089,Capacitors 4,TRUE,,VDDA bypass. 50 V X7R.
+C2,1,22u,Capacitor_SMD:CP_Elec_6.3x7.7,Panasonic,EEEFK1J220XP,Standard Components 23,TRUE,,
+C3 C5 C39 C40,4,1u,Capacitor_SMD:C_0603_1608Metric,Würth Elektronik,885012206126,Capacitors 7,TRUE,,50 V X7R. C39 and C40 provide local VREF+ and VDDA bulk bypass.
+C4,1,10u,Capacitor_SMD:C_1206_3216Metric,Würth Elektronik,885012108021,Capacitors 14,TRUE,,25 V X5R. Confirm effective capacitance at 5 V.
+C7 C8,2,15p,Capacitor_SMD:C_0603_1608Metric,Würth Elektronik,885012006003,Preferred vendor,,,10 V C0G. Check oscillator load including stray capacitance.
+C6 C19,2,4u7,Capacitor_SMD:C_1206_3216Metric,Würth Elektronik,885012108020,Capacitors 18,TRUE,,25 V X5R. Confirm effective capacitance at 3.3 V. C6 is now 1206.
+C20 C21,2,4n7,Capacitor_SMD:C_0603_1608Metric,Würth Elektronik,885012206087,Preferred vendor,,,50 V X7R
+D1 D16,2,SSA34,Diode_SMD:D_SMA,Vishay,SSA34-E3/61T,Preferred vendor,,,3 A 40 V Schottky in SMA. Check K1 release with D16.
+D2,1,SMAJ18A,Diode_SMD:D_SMA,Littelfuse,SMAJ18A,Standard Components 7,TRUE,,
+D3 D4 D5 D6 D7 D8 D9 D10 D11,9,PWR,LED_SMD:LED_0603_1608Metric,NationStar,NCD0603R1,Standard Components 12,FALSE,,Red power indicators. Check brightness at fitted resistor current.
+D12 D15,2,NSR0530H,Diode_SMD:D_SOD-323,onsemi,NSR0530HT1G,Standard Components 3,FALSE,,SOD-323. Ordering suffix selected for the listed family.
+D13 D14 D17,3,ESD2CANFD24,Package_TO_SOT_SMD:SOT-23,Texas Instruments,ESD2CANFD24DBZR,Standard Components 8,FALSE,,"SOT-23 DBZ. J1, J7 and J8 respectively."
+F1,1,300mA,Fuse:Fuse_1206_3216Metric,YAGEO,SMDH1206B030TF,Design selection,,,"300 mA hold at reference temperature, 24 V PPTC. Check hot hold and fault curve before release."
+F2 F3 F4 F5 F6 F7 F8 F9,8,Fuse,yfs:Keystone_3557-2,Keystone,3557-2,Electro-Mechanical 7,FALSE,,Holder only. Do not populate blade fuses from this row. See docs/fuses.md.
+F11,1,Polyfuse,Capacitor_SMD:C_0805_2012Metric,Littelfuse,0805L010/24YR,Existing,,,Retain original protection rating.
+IC1 IC2,2,TCAN1051HGDRQ1,yfs:TCAN1051HGDRQ1,Texas Instruments,TCAN1051HGDRQ1,Standard Components 41,TRUE,,
+J1,1,Conn_01x35,yfs:AMPSEAL-35-776163,TE Connectivity,776163-1,Connectors 17,TRUE,776164-1,TSAC 35-way
+J2 J4 J8,3,BUTTON/Conn_01x04/TSAC_DETECTOR,yfs:MolexMicrofitPlus1x4,Molex,2157601004,Connectors 7,TRUE,2157591004,Black. Retain mating housings.
+J3,1,PRECHARGE,yfs:MolexMicrofitPlus2x4,Molex,2125280800,Existing,,,Preserve TSAL 2x4. From existing footprint tag.
+J5 J6 J12 J13,4,Conn_01x02/LVS,yfs:MolexMicrofitPlus1x2,Molex,2157601002,Connectors 3,TRUE,2157591002,Black. Retain mating housings.
+J7,1,Conn_01x23,yfs:AMPSEAL-23-776087,TE Connectivity,776087-1,Connectors 16,TRUE,770680-1,Charger box 23-way
+J15,1,SWD,charger:FTSH-107-01-L-D-K,Samtec,FTSH-107-01-L-D-K,Existing,,,1.27 mm pitch. Pin 1 is a custom auxiliary power input.
+J16,1,Conn_01x02,yfs:MolexMicrofitPlus1x2,Molex,2157601002,Connectors 3,TRUE,2157591002,Black. AMS reset. Separate momentary SPST-NO switch across pins 1 and 2.
+J17,1,Conn_01x02,yfs:MolexMicrofitPlus1x2,Molex,2157601002,Connectors 3,TRUE,2157591002,Black. SDN reset. Separate momentary SPST-NO switch across pins 1 and 2.
+J18,1,Conn_01x02,yfs:MolexMicrofitPlus1x2,Molex,2157601002,Connectors 3,TRUE,2157591002,Black. IMD reset. Separate momentary SPST-NO switch across pins 1 and 2.
+K1,1,G2RL-2A,Relay_THT:Relay_DPST_Omron_G2RL-2A,Omron,G2RL-2A DC12,Standard Components 17,TRUE,,12 V coil. DPST-NO.
+Q1,1,2N7002,Package_TO_SOT_SMD:SOT-23,Nexperia,2N7002,Standard Components 20,TRUE,,
+Q2,1,Si2319CDS,Package_TO_SOT_SMD:SOT-23,Vishay,Si2319CDS,Standard Components 21,TRUE,,
+R1,1,2k2,Resistor_SMD:R_0603_1608Metric,Würth Elektronik,560112116098,Resistors 10,TRUE,,
+R2,1,27k,Resistor_SMD:R_0603_1608Metric,Würth Elektronik,560112116023,Preferred vendor,,,
+R3 R8 R9 R10 R11 R12 R13 R14 R15 R16,10,4k7,Resistor_SMD:R_0603_1608Metric,Würth Elektronik,560112116006,Resistors 11,TRUE,,
+R4 R6 R7 R18,4,10k,Resistor_SMD:R_0603_1608Metric,Würth Elektronik,560112116005,Resistors 12,TRUE,,
+R5,1,1k,Resistor_SMD:R_0603_1608Metric,Würth Elektronik,560112116014,Resistors 9,TRUE,,
+R17,1,39k,Resistor_SMD:R_0603_1608Metric,Würth Elektronik,560112116110,Preferred vendor,,,
+R19 R20 R21 R22,4,62R,Resistor_SMD:R_0603_1608Metric,Vishay,CRCW060362R0FKEA,Preferred vendor,,,62 ohm 1% 100 mW. Retain CAN split termination values.
+RN1 RN3 RN5 RN7,4,30k,Resistor_SMD:R_Array_Convex_4x1206,YAGEO,YC324-FK-0730KL,Design selection,,,"Isolated 4 × 30 kΩ, 1%. Confirm order availability and isolated pin pairs."
+RN2 RN4 RN6 RN8,4,10k,Resistor_SMD:R_Array_Convex_4x1206,YAGEO,YC324-FK-0710KL,Existing,,,
+SW1,1,SW_Push,charger:SKRPACE010_Push,Alps Alpine,SKRPACE010,Electro-Mechanical 2,TRUE,,Project footprint groups terminals horizontally. Check released NRST before power-up.
+U1,1,TPS7B88,Package_TO_SOT_SMD:TO-252-2,Texas Instruments,TPS7B8850QKVURQ1,Standard Components 24,TRUE,,
+U2,1,MCP1700x-330xxMB,Package_TO_SOT_SMD:SOT-89-3,Microchip,MCP1700T-3302E/MB,Standard Components 25,TRUE,,
+U3,1,STM32G474RETx,Package_QFP:LQFP-64_10x10mm_P0.5mm,STMicroelectronics,STM32G474RET6,Standard Components 29,FALSE,,"LQFP64, 512 KB. Confirm grade 6 temperature range for the installation."
+Y1,1,16 MHz,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,Würth Elektronik,830107878109,Preferred vendor,,,Existing crystal. 12 pF load.

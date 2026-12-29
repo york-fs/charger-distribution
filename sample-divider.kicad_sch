@@ -1316,6 +1316,7 @@
 				)
 			)
 		)
+		(property "Mfr #" "YC324-FK-0730KL"(at 110.49 55.88 0)(hide yes)(effects(font(size 1 1))))
 		(pin "6"
 			(uuid "23ff254c-cb04-444d-84f8-afc533de4e05")
 		)
@@ -1595,6 +1596,8 @@
 				)
 			)
 		)
+		(property "Mfr" "Würth Elektronik"(at 158.75 64.77 0)(hide yes)(effects(font(size 1 1))))
+		(property "Mfr #" "885012206095"(at 158.75 64.77 0)(hide yes)(effects(font(size 1 1))))
 		(pin "2"
 			(uuid "a4383901-bae1-4895-ba4f-f88d328f8da0")
 		)
@@ -1689,6 +1692,8 @@
 				)
 			)
 		)
+		(property "Mfr" "Würth Elektronik"(at 148.59 64.77 0)(hide yes)(effects(font(size 1 1))))
+		(property "Mfr #" "885012206095"(at 148.59 64.77 0)(hide yes)(effects(font(size 1 1))))
 		(pin "2"
 			(uuid "db52e056-e5f9-40dd-92aa-3ad6038dc949")
 		)
@@ -1783,6 +1788,8 @@
 				)
 			)
 		)
+		(property "Mfr" "Würth Elektronik"(at 138.43 64.77 0)(hide yes)(effects(font(size 1 1))))
+		(property "Mfr #" "885012206095"(at 138.43 64.77 0)(hide yes)(effects(font(size 1 1))))
 		(pin "2"
 			(uuid "277c76ae-bcfa-4760-8765-d94d920075c6")
 		)
@@ -1877,6 +1884,8 @@
 				)
 			)
 		)
+		(property "Mfr" "Würth Elektronik"(at 168.91 64.77 0)(hide yes)(effects(font(size 1 1))))
+		(property "Mfr #" "885012206095"(at 168.91 64.77 0)(hide yes)(effects(font(size 1 1))))
 		(pin "2"
 			(uuid "de9b74e8-7779-4e0e-9456-0ec033bdee7b")
 		)
