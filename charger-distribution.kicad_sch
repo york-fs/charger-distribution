@@ -10064,6 +10064,18 @@
 		(uuid "104dcb9d-764d-43c8-8767-5c0e5d50f5b7")
 	)
 	(rectangle
+		(start 231.14 306.07)
+		(end 294.386 338.3)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "12097323-ca63-4ff2-91bf-c8b2b26c250a")
+	)
+	(rectangle
 		(start 132.08 259.08)
 		(end 226.06 314.96)
 		(stroke
@@ -10373,6 +10385,28 @@
 		)
 		(uuid "c0e79c09-cc47-4f43-91db-2ad4e3f02433")
 	)
+	(text "AMS / IMD LAMP DRIVE"
+		(exclude_from_sim no)
+		(at 231.14 304.8 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+			)
+			(justify left)
+		)
+		(uuid "cb878a91-37a9-4451-a277-0277222ffc06")
+	)
+	(text "High = healthy.\nLow, broken or\nunpowered =\nlamp on (T 11.9.2)"
+		(exclude_from_sim no)
+		(at 276 322.58 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "d5de37dd-3a96-436c-88a0-3c4a22131a37")
+	)
 	(text "FUSING"
 		(exclude_from_sim no)
 		(at 236.22 180.594 0)
@@ -10432,6 +10466,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0931cdde-aea2-40d4-a7fd-52126ab7a9df")
+	)
+	(junction
+		(at 242.57 281.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a998e14-19db-41f4-865e-f9ea2b9c1d08")
 	)
 	(junction
 		(at 312.42 30.48)
@@ -11447,6 +11487,16 @@
 	)
 	(wire
 		(pts
+			(xy 313.69 355.6) (xy 313.69 359.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13f53431-51d4-4333-8abb-4dde4aa2f94f")
+	)
+	(wire
+		(pts
 			(xy 287.02 99.06) (xy 292.1 99.06)
 		)
 		(stroke
@@ -11624,6 +11674,16 @@
 			(type default)
 		)
 		(uuid "1fd8fa1a-ed7b-42c3-8064-a4ff42679642")
+	)
+	(wire
+		(pts
+			(xy 246.38 314.96) (xy 248.92 314.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2157380f-5b4d-4944-9831-3c8009fc19c6")
 	)
 	(wire
 		(pts
@@ -11817,6 +11877,16 @@
 	)
 	(wire
 		(pts
+			(xy 355.6 248.92) (xy 349.25 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d7ad142-e874-47c3-a96c-75220985fc27")
+	)
+	(wire
+		(pts
 			(xy 242.57 213.36) (xy 242.57 224.79)
 		)
 		(stroke
@@ -11824,6 +11894,16 @@
 			(type default)
 		)
 		(uuid "2dd648a8-b7eb-493c-af4c-651154b1eb7c")
+	)
+	(wire
+		(pts
+			(xy 246.38 330.2) (xy 248.92 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e82aa87-81a3-4c1c-904e-f98a1d7e37da")
 	)
 	(wire
 		(pts
@@ -12577,6 +12657,16 @@
 	)
 	(wire
 		(pts
+			(xy 332.74 121.92) (xy 327.66 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c927527-3b60-45ff-b74c-9bb100fb4e7b")
+	)
+	(wire
+		(pts
 			(xy 190.5 130.81) (xy 190.5 133.35)
 		)
 		(stroke
@@ -12594,6 +12684,16 @@
 			(type default)
 		)
 		(uuid "5f359192-98ca-4b32-99a0-ea94fac964e7")
+	)
+	(wire
+		(pts
+			(xy 322.58 248.92) (xy 328.93 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f658f42-a97c-4792-842f-6de74e275eff")
 	)
 	(wire
 		(pts
@@ -13124,6 +13224,16 @@
 			(type default)
 		)
 		(uuid "853a39af-cd10-465f-a026-3fcea629e81f")
+	)
+	(wire
+		(pts
+			(xy 313.69 374.65) (xy 313.69 377.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "863b9a57-0777-4f24-a71b-0b187c643531")
 	)
 	(wire
 		(pts
@@ -14337,6 +14447,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 293.37) (xy 251.46 293.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d17f0298-3beb-4222-9bdd-13f8d336fdaf")
+	)
+	(wire
+		(pts
 			(xy 322.58 260.35) (xy 328.93 260.35)
 		)
 		(stroke
@@ -14387,6 +14507,16 @@
 	)
 	(wire
 		(pts
+			(xy 259.08 293.37) (xy 266.7 293.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d489e882-fae1-447b-b585-bbcfe560b02e")
+	)
+	(wire
+		(pts
 			(xy 127 143.51) (xy 127 140.97)
 		)
 		(stroke
@@ -14414,6 +14544,16 @@
 			(type default)
 		)
 		(uuid "d59d9464-090f-412d-8513-226dc513ecb8")
+	)
+	(wire
+		(pts
+			(xy 323.85 201.93) (xy 328.93 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7502013-efc7-4596-8907-5e961723adf7")
 	)
 	(wire
 		(pts
@@ -14464,6 +14604,16 @@
 			(type default)
 		)
 		(uuid "d9354a16-a504-4944-83ca-a859f1270c72")
+	)
+	(wire
+		(pts
+			(xy 242.57 281.94) (xy 242.57 293.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d98c1930-ee9f-46e1-9b0f-607d3085afbc")
 	)
 	(wire
 		(pts
@@ -14704,6 +14854,16 @@
 			(type default)
 		)
 		(uuid "ead107af-c1a0-4be0-a70e-8d8c19fc577d")
+	)
+	(wire
+		(pts
+			(xy 332.74 93.98) (xy 327.66 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb363ce6-6555-48fc-9443-7dc0956bc279")
 	)
 	(wire
 		(pts
@@ -15449,6 +15609,28 @@
 			)
 		)
 	)
+	(global_label "4OUT3"
+		(shape output)
+		(at 332.74 121.92 0)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left)
+		)
+		(uuid "13bc9141-3726-405c-93af-35ae10ca4717")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 332.74 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "SDN_DOOR_OUT"
 		(shape output)
 		(at 105.41 52.07 0)
@@ -15462,6 +15644,30 @@
 		(uuid "14fd68af-5e93-4f6b-b705-28d79b614407")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 116.9983 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "12V_LAMP_IMD"
+		(shape output)
+		(at 266.7 293.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left)
+		)
+		(uuid "150ed07e-4a0e-4dce-bc9d-ebb72547c509")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 281.4153 293.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16605,6 +16811,28 @@
 			)
 		)
 	)
+	(global_label "IMD_LIGHT"
+		(shape input)
+		(at 246.38 314.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5be8df1e-4f45-46f1-92db-9e5f6bf03d2f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.38 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "2OUT1"
 		(shape output)
 		(at 355.6 223.52 0)
@@ -16882,6 +17110,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "AMS_LAMP"
+		(shape output)
+		(at 256.54 335.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "69e69ef1-26a3-4adc-9a67-e0d6af45a6ba")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 256.54 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -17259,6 +17509,50 @@
 			)
 		)
 	)
+	(global_label "AMS_LIGHT"
+		(shape input)
+		(at 246.38 330.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "81e21dac-69a9-4eac-943f-4bdfa4cefe0d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.38 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "IMD_LAMP"
+		(shape output)
+		(at 256.54 320.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "831e37f6-cefe-4a9c-969f-f3c6279861e0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 256.54 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "12V_AMS"
 		(shape bidirectional)
 		(at 177.8 194.31 0)
@@ -17611,6 +17905,30 @@
 			)
 		)
 	)
+	(global_label "12V_LAMP_IMD"
+		(shape output)
+		(at 313.69 355.6 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left)
+		)
+		(uuid "9b797ae6-4fe9-4e48-8e24-5c3a4242fb1b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 313.69 340.8847 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "CANFDH"
 		(shape bidirectional)
 		(at 111.76 194.31 0)
@@ -17893,6 +18211,28 @@
 			)
 		)
 	)
+	(global_label "BELOW_HV_LIMIT"
+		(shape input)
+		(at 322.58 248.92 180)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify right)
+		)
+		(uuid "b0cbfbbe-cb8b-467d-8100-66e7b5cf5b2f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 322.58 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "GND"
 		(shape bidirectional)
 		(at 41.91 27.94 0)
@@ -17984,6 +18324,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "BELOW_HV_MCU"
+		(shape output)
+		(at 355.6 248.92 0)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left)
+		)
+		(uuid "b986eb89-5d6c-4b8b-9a66-388844c9220f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 355.6 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -18080,6 +18442,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "SDC_COIL"
+		(shape input)
+		(at 323.85 201.93 180)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify right)
+		)
+		(uuid "c413c77e-f16d-4f0e-a373-a30302af59e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 323.85 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -18341,6 +18725,28 @@
 			)
 		)
 	)
+	(global_label "12V_LAMP_IMD"
+		(shape input)
+		(at 256.54 309.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d4fbd70d-d7bb-4761-949c-74b9a42e80cc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 256.54 309.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "SDN_PRCHG_IN"
 		(shape bidirectional)
 		(at 41.91 109.22 0)
@@ -18569,6 +18975,28 @@
 			)
 		)
 	)
+	(global_label "BELOW_HV_MCU"
+		(shape output)
+		(at 332.74 93.98 0)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left)
+		)
+		(uuid "e9bd6318-c946-42b1-b718-ddd2c77fd424")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 332.74 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "4OUT1"
 		(shape output)
 		(at 355.6 274.32 0)
@@ -18614,6 +19042,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "12V_LAMP_AMS"
+		(shape input)
+		(at 256.54 325.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ede9c88f-ef97-4d20-8bab-29250d7e04f4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 256.54 325.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -21371,6 +21821,113 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:Si2319CDS")
+		(at 254 330.2 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2460a91f-0e75-44d4-800c-2ee40ba6561c")
+		(property "Reference" "Q4"
+			(at 260.35 328.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Si2319CDS"
+			(at 260.35 331.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 254 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-4.4A Id, -40V Vds, P-Channel MOSFET, SOT-23"
+			(at 254 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Vishay"
+			(at 254 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "Si2319CDS"
+			(at 254 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ef59bba-61c2-4fe5-802b-f661594dfe58")
+		)
+		(pin "2"
+			(uuid "593d946f-7152-4a76-af75-a735b5b1615b")
+		)
+		(pin "3"
+			(uuid "7412dfdd-7711-4200-9dd0-680b4f3a4af9")
+		)
+		(instances
+			(project "charger-distribution"
+				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "GND_1")
 		(lib_id "power:GND")
 		(at 43.18 242.57 90)
@@ -22226,6 +22783,86 @@
 			(project "charger-distribution"
 				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
 					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 246.38 335.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "33ff2d16-1e63-4e2c-96f0-3fe59c016c16")
+		(property "Reference" "#PWR911"
+			(at 246.38 337.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 246.38 338.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 246.38 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "583185dc-8d10-4246-b6bb-30bbe15c1eec")
+		)
+		(instances
+			(project "charger-distribution"
+				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
+					(reference "#PWR911")
 					(unit 1)
 				)
 			)
@@ -26626,6 +27263,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 246.38 320.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "787494a4-3c53-44e2-a13c-47d7c7315bea")
+		(property "Reference" "#PWR910"
+			(at 246.38 321.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 246.38 322.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 246.38 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38016415-1f0c-42c3-bacd-c7377e1c3fb4")
+		)
+		(instances
+			(project "charger-distribution"
+				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
+					(reference "#PWR910")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
 		(at 311.15 302.26 0)
 		(unit 1)
@@ -28067,6 +28784,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 313.69 363.22 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8aa9e83c-ba9b-47bd-b0eb-55c76115e862")
+		(property "Reference" "R25"
+			(at 316.23 361.9499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4k7"
+			(at 316.23 364.4899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 315.468 363.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 313.69 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 313.69 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 313.69 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Mfr #" "560112116006"
+			(at 313.69 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2b271710-6897-4380-b1a5-21c69b311393")
+		)
+		(pin "1"
+			(uuid "0f01dc2b-fb3d-44ee-9cfd-68d0cf1c20d5")
+		)
+		(instances
+			(project "charger-distribution"
+				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 35.56 265.43 0)
 		(mirror y)
@@ -28457,6 +29278,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 313.69 377.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "90d4222d-3c25-4f69-8fd0-d45a2fddd837")
+		(property "Reference" "#PWR912"
+			(at 313.69 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 313.69 382.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 313.69 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 313.69 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 313.69 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3a28f2f-fc69-4cae-b9e2-888dabaf6748")
+		)
+		(instances
+			(project "charger-distribution"
+				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
+					(reference "#PWR912")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 452.12 274.32 90)
 		(unit 1)
@@ -28553,6 +29453,109 @@
 			(project "charger-distribution"
 				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
 					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 246.38 317.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94ef17bd-dd00-466d-95e6-6f33c78e82f4")
+		(property "Reference" "R23"
+			(at 240 317.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220k"
+			(at 240 319.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 246.38 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 246.38 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Vishay"
+			(at 246.38 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "CRCW0603220KFKEA"
+			(at 246.38 317.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd4173de-91b3-48cd-8a72-9d267511ffd2")
+		)
+		(pin "2"
+			(uuid "6d46c7d9-c421-4fe3-8edd-75598562a973")
+		)
+		(instances
+			(project "charger-distribution"
+				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -31536,6 +32539,130 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 255.27 293.37 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cc93a6c7-7d88-458d-8baa-4384d25fb3f6")
+		(property "Reference" "F10"
+			(at 255.27 288.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "500mA"
+			(at 255.27 290.83 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_0805_2012Metric"
+			(at 260.35 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 255.27 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dist" "LCSC"
+			(at 255.27 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dist #" "C22435898"
+			(at 255.27 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "LUTE"
+			(at 255.27 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "0805L050/16XR"
+			(at 255.27 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66eafb04-1727-4feb-b4cf-b9e838088cb6")
+		)
+		(pin "2"
+			(uuid "8b446e24-72b6-4de6-b39d-b5e02bd07232")
+		)
+		(instances
+			(project "charger-distribution"
+				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
+					(reference "F10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x35")
 		(at 33.02 66.04 0)
 		(mirror y)
@@ -32925,6 +34052,121 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 313.69 370.84 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d8af75b7-8bab-4c53-90e1-5cf98f635b4b")
+		(property "Reference" "D18"
+			(at 317.5 371.1574 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "PWR"
+			(at 317.5 373.6974 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 313.69 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 313.69 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 313.69 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 313.69 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "NationStar"
+			(at 313.69 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Mfr #" "NCD0603R1"
+			(at 313.69 370.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "131629cb-32c3-4be9-8974-a815478b5267")
+		)
+		(pin "1"
+			(uuid "b2832b35-bd37-4a10-876d-27377f345204")
+		)
+		(instances
+			(project "charger-distribution"
+				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
+					(reference "D18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 245.11 377.19 0)
 		(unit 1)
@@ -34231,6 +35473,113 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:Si2319CDS")
+		(at 254 314.96 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee4dc9b6-fac4-4243-890a-04bab572eda1")
+		(property "Reference" "Q3"
+			(at 260.35 313.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Si2319CDS"
+			(at 260.35 316.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 254 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-4.4A Id, -40V Vds, P-Channel MOSFET, SOT-23"
+			(at 254 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Vishay"
+			(at 254 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "Si2319CDS"
+			(at 254 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1dc1a0dd-8793-44a9-a636-f213d50edeef")
+		)
+		(pin "2"
+			(uuid "355e8561-5b96-474f-9f3a-1f00c83ea41f")
+		)
+		(pin "3"
+			(uuid "34a357d6-ca82-4f51-a7cc-38e75859981b")
+		)
+		(instances
+			(project "charger-distribution"
+				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 251.46 66.04 0)
 		(unit 1)
@@ -34939,6 +36288,109 @@
 			(project "charger-distribution"
 				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
 					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 246.38 332.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f7f6cfe4-c3f8-4b4c-9177-4dfdfb286ac0")
+		(property "Reference" "R24"
+			(at 240 332.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220k"
+			(at 240 334.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 246.38 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 246.38 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Vishay"
+			(at 246.38 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "CRCW0603220KFKEA"
+			(at 246.38 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65e0f4a9-7356-498f-86d4-7f32bdea73a6")
+		)
+		(pin "2"
+			(uuid "ea37278b-a16e-4a1c-b53e-1d92c7e5b0db")
+		)
+		(instances
+			(project "charger-distribution"
+				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -35762,587 +37214,4 @@
 		)
 	)
 	(embedded_fonts no)
-	(symbol (lib_id "Transistor_FET:Si2319CDS") (at 254 314.96 0) (mirror x) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "ee4dc9b6-fac4-4243-890a-04bab572eda1")
-		(property "Reference" "Q3" (at 260.35 313.69 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "Si2319CDS" (at 260.35 316.22999999999996 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 254 314.96 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 254 314.96 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "-4.4A Id, -40V Vds, P-Channel MOSFET, SOT-23" (at 254 314.96 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Mfr" "Vishay" (at 254 314.96 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Mfr #" "Si2319CDS" (at 254 314.96 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "1dc1a0dd-8793-44a9-a636-f213d50edeef"))
-		(pin "2" (uuid "355e8561-5b96-474f-9f3a-1f00c83ea41f"))
-		(pin "3" (uuid "34a357d6-ca82-4f51-a7cc-38e75859981b"))
-		(instances (project "charger-distribution" (path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e" (reference "Q3") (unit 1))))
-	)
-	(global_label "12V_LAMP_IMD" (shape input) (at 256.54 309.88 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d4fbd70d-d7bb-4761-949c-74b9a42e80cc") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 256.54 309.88 0) (hide yes) (effects (font (size 1.27 1.27)))))
-	(global_label "IMD_LAMP" (shape output) (at 256.54 320.03999999999996 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "831e37f6-cefe-4a9c-969f-f3c6279861e0") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 256.54 320.03999999999996 0) (hide yes) (effects (font (size 1.27 1.27)))))
-	(wire (pts (xy 246.38 314.96) (xy 248.92 314.96)) (stroke (width 0) (type default)) (uuid "2157380f-5b4d-4944-9831-3c8009fc19c6"))
-	(global_label "IMD_LIGHT" (shape input) (at 246.38 314.96 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5be8df1e-4f45-46f1-92db-9e5f6bf03d2f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 246.38 314.96 0) (hide yes) (effects (font (size 1.27 1.27)))))
-	(symbol (lib_id "Device:R_Small") (at 246.38 317.5 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "94ef17bd-dd00-466d-95e6-6f33c78e82f4")
-		(property "Reference" "R23" (at 240.0 317.15999999999997 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "220k" (at 240.0 319.15999999999997 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 246.38 317.5 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 246.38 317.5 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Resistor, small symbol" (at 246.38 317.5 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Mfr" "Vishay" (at 246.38 317.5 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Mfr #" "CRCW0603220KFKEA" (at 246.38 317.5 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "dd4173de-91b3-48cd-8a72-9d267511ffd2"))
-		(pin "2" (uuid "6d46c7d9-c421-4fe3-8edd-75598562a973"))
-		(instances (project "charger-distribution" (path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e" (reference "R23") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 246.38 320.03999999999996 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "787494a4-3c53-44e2-a13c-47d7c7315bea")
-		(property "Reference" "#PWR910" (at 246.38 321.96 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "GND" (at 246.38 322.96 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "" (at 246.38 320.03999999999996 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 246.38 320.03999999999996 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "" (at 246.38 320.03999999999996 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "38016415-1f0c-42c3-bacd-c7377e1c3fb4"))
-		(instances (project "charger-distribution" (path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e" (reference "#PWR910") (unit 1))))
-	)
-	(symbol (lib_id "Transistor_FET:Si2319CDS") (at 254 330.2 0) (mirror x) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "2460a91f-0e75-44d4-800c-2ee40ba6561c")
-		(property "Reference" "Q4" (at 260.35 328.93 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "Si2319CDS" (at 260.35 331.46999999999997 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 254 330.2 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 254 330.2 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "-4.4A Id, -40V Vds, P-Channel MOSFET, SOT-23" (at 254 330.2 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Mfr" "Vishay" (at 254 330.2 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Mfr #" "Si2319CDS" (at 254 330.2 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "3ef59bba-61c2-4fe5-802b-f661594dfe58"))
-		(pin "2" (uuid "593d946f-7152-4a76-af75-a735b5b1615b"))
-		(pin "3" (uuid "7412dfdd-7711-4200-9dd0-680b4f3a4af9"))
-		(instances (project "charger-distribution" (path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e" (reference "Q4") (unit 1))))
-	)
-	(global_label "12V_LAMP_AMS" (shape input) (at 256.54 325.12 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ede9c88f-ef97-4d20-8bab-29250d7e04f4") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 256.54 325.12 0) (hide yes) (effects (font (size 1.27 1.27)))))
-	(global_label "AMS_LAMP" (shape output) (at 256.54 335.28 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "69e69ef1-26a3-4adc-9a67-e0d6af45a6ba") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 256.54 335.28 0) (hide yes) (effects (font (size 1.27 1.27)))))
-	(wire (pts (xy 246.38 330.2) (xy 248.92 330.2)) (stroke (width 0) (type default)) (uuid "2e82aa87-81a3-4c1c-904e-f98a1d7e37da"))
-	(global_label "AMS_LIGHT" (shape input) (at 246.38 330.2 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "81e21dac-69a9-4eac-943f-4bdfa4cefe0d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 246.38 330.2 0) (hide yes) (effects (font (size 1.27 1.27)))))
-	(symbol (lib_id "Device:R_Small") (at 246.38 332.74 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "f7f6cfe4-c3f8-4b4c-9177-4dfdfb286ac0")
-		(property "Reference" "R24" (at 240.0 332.4 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "220k" (at 240.0 334.4 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 246.38 332.74 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 246.38 332.74 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "Resistor, small symbol" (at 246.38 332.74 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Mfr" "Vishay" (at 246.38 332.74 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Mfr #" "CRCW0603220KFKEA" (at 246.38 332.74 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "65e0f4a9-7356-498f-86d4-7f32bdea73a6"))
-		(pin "2" (uuid "ea37278b-a16e-4a1c-b53e-1d92c7e5b0db"))
-		(instances (project "charger-distribution" (path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e" (reference "R24") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 246.38 335.28 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "33ff2d16-1e63-4e2c-96f0-3fe59c016c16")
-		(property "Reference" "#PWR911" (at 246.38 337.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "GND" (at 246.38 338.2 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "" (at 246.38 335.28 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 246.38 335.28 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "" (at 246.38 335.28 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "583185dc-8d10-4246-b6bb-30bbe15c1eec"))
-		(instances (project "charger-distribution" (path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e" (reference "#PWR911") (unit 1))))
-	)
-	(text "AMS / IMD LAMP DRIVE" (exclude_from_sim no) (at 231.14 304.8 0) (effects (font (size 1.9 1.9)) (justify left)) (uuid "cb878a91-37a9-4451-a277-0277222ffc06"))
-	(text "High = healthy.\nLow, broken or\nunpowered =\nlamp on (T 11.9.2)" (exclude_from_sim no) (at 276.0 322.58 0) (effects (font (size 1 1)) (justify left)) (uuid "d5de37dd-3a96-436c-88a0-3c4a22131a37"))
-	(rectangle (start 231.14 306.07) (end 294.386 338.3) (stroke (width 0) (type default)) (fill (type none)) (uuid "12097323-ca63-4ff2-91bf-c8b2b26c250a"))
-	(symbol
-		(lib_id "Device:Polyfuse")
-		(at 255.27 293.37 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cc93a6c7-7d88-458d-8baa-4384d25fb3f6")
-		(property "Reference" "F10"
-			(at 255.27 288.29 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "500mA"
-			(at 255.27 290.83 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Fuse:Fuse_0805_2012Metric"
-			(at 260.35 292.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 255.27 293.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 255.27 293.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dist" "LCSC"
-			(at 255.27 293.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dist #" "C22435898"
-			(at 255.27 293.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfr" "LUTE"
-			(at 255.27 293.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfr #" "0805L050/16XR"
-			(at 255.27 293.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "66eafb04-1727-4feb-b4cf-b9e838088cb6")
-		)
-		(pin "2"
-			(uuid "8b446e24-72b6-4de6-b39d-b5e02bd07232")
-		)
-		(instances
-			(project "charger-distribution"
-				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
-					(reference "F10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire (pts (xy 242.57 281.94) (xy 242.57 293.37)) (stroke (width 0) (type default)) (uuid "d98c1930-ee9f-46e1-9b0f-607d3085afbc"))
-	(wire (pts (xy 242.57 293.37) (xy 251.46 293.37)) (stroke (width 0) (type default)) (uuid "d17f0298-3beb-4222-9bdd-13f8d336fdaf"))
-	(wire (pts (xy 259.08 293.37) (xy 266.7 293.37)) (stroke (width 0) (type default)) (uuid "d489e882-fae1-447b-b585-bbcfe560b02e"))
-	(junction (at 242.57 281.94) (diameter 0) (color 0 0 0 0) (uuid "0a998e14-19db-41f4-865e-f9ea2b9c1d08"))
-	(global_label "12V_LAMP_IMD"
-		(shape output)
-		(at 266.7 293.37 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.143 1.143)
-			)
-			(justify left)
-		)
-		(uuid "150ed07e-4a0e-4dce-bc9d-ebb72547c509")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 281.4153 293.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "12V_LAMP_IMD"
-		(shape output)
-		(at 313.69 355.6 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.143 1.143)
-			)
-			(justify left)
-		)
-		(uuid "9b797ae6-4fe9-4e48-8e24-5c3a4242fb1b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 313.69 340.8847 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 313.69 363.22 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8aa9e83c-ba9b-47bd-b0eb-55c76115e862")
-		(property "Reference" "R25"
-			(at 316.23 361.9499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "4k7"
-			(at 316.23 364.4899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 315.468 363.22 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 313.69 363.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 313.69 363.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfr" "Würth Elektronik"
-			(at 313.69 363.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Mfr #" "560112116006"
-			(at 313.69 363.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2b271710-6897-4380-b1a5-21c69b311393")
-		)
-		(pin "1"
-			(uuid "0f01dc2b-fb3d-44ee-9cfd-68d0cf1c20d5")
-		)
-		(instances
-			(project "charger-distribution"
-				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
-					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 313.69 370.84 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d8af75b7-8bab-4c53-90e1-5cf98f635b4b")
-		(property "Reference" "D18"
-			(at 317.5 371.1574 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "PWR"
-			(at 317.5 373.6974 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 313.69 370.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 313.69 370.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 313.69 370.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 313.69 370.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mfr" "NationStar"
-			(at 313.69 370.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Mfr #" "NCD0603R1"
-			(at 313.69 370.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "131629cb-32c3-4be9-8974-a815478b5267")
-		)
-		(pin "1"
-			(uuid "b2832b35-bd37-4a10-876d-27377f345204")
-		)
-		(instances
-			(project "charger-distribution"
-				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
-					(reference "D18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 313.69 377.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "90d4222d-3c25-4f69-8fd0-d45a2fddd837")
-		(property "Reference" "#PWR912"
-			(at 313.69 383.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 313.69 382.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 313.69 377.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 313.69 377.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 313.69 377.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c3a28f2f-fc69-4cae-b9e2-888dabaf6748")
-		)
-		(instances
-			(project "charger-distribution"
-				(path "/7d3a6537-61d1-4cbc-b1b3-5cd6cf25533e"
-					(reference "#PWR912")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 313.69 355.6) (xy 313.69 359.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13f53431-51d4-4333-8abb-4dde4aa2f94f")
-	)
-	(wire
-		(pts
-			(xy 313.69 374.65) (xy 313.69 377.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "863b9a57-0777-4f24-a71b-0b187c643531")
-	)
-	(wire (pts (xy 323.85 201.93) (xy 328.93 201.93)) (stroke (width 0) (type default)) (uuid "d7502013-efc7-4596-8907-5e961723adf7"))
-	(global_label "SDC_COIL" (shape input) (at 323.85 201.93 180) (effects (font (size 1.143 1.143)) (justify right)) (uuid "c413c77e-f16d-4f0e-a373-a30302af59e3") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 323.85 201.93 0) (hide yes) (effects (font (size 1.27 1.27)))))
-	(wire (pts (xy 322.58 248.92) (xy 328.93 248.92)) (stroke (width 0) (type default)) (uuid "5f658f42-a97c-4792-842f-6de74e275eff"))
-	(global_label "BELOW_HV_LIMIT" (shape input) (at 322.58 248.92 180) (effects (font (size 1.143 1.143)) (justify right)) (uuid "b0cbfbbe-cb8b-467d-8100-66e7b5cf5b2f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 322.58 248.92 0) (hide yes) (effects (font (size 1.27 1.27)))))
-	(wire (pts (xy 355.6 248.92) (xy 349.25 248.92)) (stroke (width 0) (type default)) (uuid "2d7ad142-e874-47c3-a96c-75220985fc27"))
-	(global_label "BELOW_HV_MCU" (shape output) (at 355.6 248.92 0) (effects (font (size 1.143 1.143)) (justify left)) (uuid "b986eb89-5d6c-4b8b-9a66-388844c9220f") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 355.6 248.92 0) (hide yes) (effects (font (size 1.27 1.27)))))
-	(wire (pts (xy 332.74 93.98) (xy 327.66 93.98)) (stroke (width 0) (type default)) (uuid "eb363ce6-6555-48fc-9443-7dc0956bc279"))
-	(global_label "BELOW_HV_MCU" (shape output) (at 332.74 93.98 0) (effects (font (size 1.143 1.143)) (justify left)) (uuid "e9bd6318-c946-42b1-b718-ddd2c77fd424") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 332.74 93.98 0) (hide yes) (effects (font (size 1.27 1.27)))))
-	(wire (pts (xy 332.74 121.92) (xy 327.66 121.92)) (stroke (width 0) (type default)) (uuid "5c927527-3b60-45ff-b74c-9bb100fb4e7b"))
-	(global_label "4OUT3" (shape output) (at 332.74 121.92 0) (effects (font (size 1.143 1.143)) (justify left)) (uuid "13bc9141-3726-405c-93af-35ae10ca4717") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 332.74 121.92 0) (hide yes) (effects (font (size 1.27 1.27)))))
 )
