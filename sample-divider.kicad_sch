@@ -1272,7 +1272,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x1206"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 110.49 62.865 90)
 			(hide yes)
 			(show_name no)
@@ -1316,7 +1316,18 @@
 				)
 			)
 		)
-		(property "Mfr #" "YC324-FK-0730KL"
+		(property "Mfr #" "YC164-FR-0730KL"
+			(at 110.49 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC #" "C728886"
 			(at 110.49 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -1406,7 +1417,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x1206"
+		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
 			(at 114.935 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -1439,18 +1450,7 @@
 				)
 			)
 		)
-		(property "DigiKey #" "13-YC324-FK-0710KLCT-ND"
-			(at 121.92 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC #" "C876914"
+		(property "LCSC #" "C110924"
 			(at 121.92 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -1472,7 +1472,7 @@
 				)
 			)
 		)
-		(property "Mfr #" "YC324-FK-0710KL"
+		(property "Mfr #" "YC164-FR-0710KL"
 			(at 121.92 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -1483,7 +1483,7 @@
 				)
 			)
 		)
-		(property "Mouser #" "603-YC324-FK-0710KL"
+		(property "Mouser #" "603-YC164-FR-0710KL"
 			(at 121.92 64.77 0)
 			(hide yes)
 			(show_name no)

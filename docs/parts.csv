@@ -39,8 +39,8 @@ R5,1,1k,Resistor_SMD:R_0603_1608Metric,Würth Elektronik,560112116014,Resistors 
 R17,1,39k,Resistor_SMD:R_0603_1608Metric,Würth Elektronik,560112116110,Preferred vendor,,,
 R23 R24,2,220k,Resistor_SMD:R_0603_1608Metric,Vishay,CRCW0603220KFKEA,Preferred vendor,,,Pull-downs on the AMS and IMD light lines.
 R19 R20 R21 R22,4,62R,Resistor_SMD:R_0603_1608Metric,Vishay,CRCW060362R0FKEA,Preferred vendor,,,62 ohm 1% 100 mW. Retain CAN split termination values.
-RN1 RN3 RN5 RN7,4,30k,Resistor_SMD:R_Array_Convex_4x1206,YAGEO,YC324-FK-0730KL,Design selection,,,"Isolated 4 × 30 kΩ, 1%. Confirm order availability and isolated pin pairs."
-RN2 RN4 RN6 RN8,4,10k,Resistor_SMD:R_Array_Convex_4x1206,YAGEO,YC324-FK-0710KL,Existing,,,
+RN1 RN3 RN5 RN7,4,30k,Resistor_SMD:R_Array_Convex_4x0603,YAGEO,YC164-FR-0730KL,Design selection,,,"Isolated 4 × 30 kΩ, 1%. Confirm order availability and isolated pin pairs."
+RN2 RN4 RN6 RN8,4,10k,Resistor_SMD:R_Array_Convex_4x0603,YAGEO,YC164-FR-0710KL,Existing,,,
 SW1,1,SW_Push,charger:SKRPACE010_Push,Alps Alpine,SKRPACE010,Electro-Mechanical 2,TRUE,,Project footprint groups terminals horizontally. Check released NRST before power-up.
 U1,1,TPS7B88,Package_TO_SOT_SMD:TO-252-2,Texas Instruments,TPS7B8850QKVURQ1,Standard Components 24,TRUE,,
 U2,1,MCP1700x-330xxMB,Package_TO_SOT_SMD:SOT-89-3,Microchip,MCP1700T-3302E/MB,Standard Components 25,TRUE,,
